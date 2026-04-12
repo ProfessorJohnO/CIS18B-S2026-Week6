@@ -9,7 +9,7 @@ public class TypeInferenceUtilitiesDemo {
     public static <T> T chooseSecond(T first, T second) {
         return second;
     }
-
+    // changes
     public static <T> T chooseNonNull(T first, T second) {
         
         if (first != null) {
@@ -28,11 +28,13 @@ public class TypeInferenceUtilitiesDemo {
         Pair<String, Integer> studentScore = pair("Ada", 98);
         String secondName = chooseSecond("Ada", "Grace");
         String explicitValue = TypeInferenceUtilitiesDemo.<String>chooseSecond(null, "fallback");
+        // changes
         String nonNull = chooseNonNull(null, "testSecond");
 
         System.out.println("Pair: " + studentScore);
         System.out.println("Second name: " + secondName);
         System.out.println("Explicit value: " + explicitValue);
+        // changes
         System.out.println("Choosing non null: " + nonNull);
     }
 }

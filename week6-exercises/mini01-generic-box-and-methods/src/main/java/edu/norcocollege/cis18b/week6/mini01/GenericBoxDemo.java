@@ -10,7 +10,7 @@ public class GenericBoxDemo {
         }
         return values.get(0);
     }
-
+    // changes
     public static <T> T last(List<T> values) {
         if (values == null || values.isEmpty()) {
             throw new IllegalArgumentException("values must contain at least one item");
@@ -28,12 +28,14 @@ public class GenericBoxDemo {
 
         String firstStudent = first(List.of("Ada", "Grace", "Margaret"));
         Integer firstScore = first(List.of(98, 91, 87));
+        // changes
         Integer lastScore = last(List.of(98, 91, 87));
 
         System.out.println("Label: " + labelBox.get());
         System.out.println("Units: " + unitsBox.get());
         System.out.println("First student: " + firstStudent);
         System.out.println("First score: " + firstScore);
+        // changes
         System.out.println("Last score: " + lastScore);
     }
 }

@@ -21,6 +21,12 @@ public final class WildcardUtils {
         values.add(75);
         values.add(80);
     }
+    // changes
+    public static void practiceString(List<? super String> names) {
+        names.add("Clara");
+        names.add("Henry");
+        names.add("Bill");
+    }
 
     public static <T> void copyAll(List<? extends T> source, List<? super T> target) {
         target.addAll(source);
