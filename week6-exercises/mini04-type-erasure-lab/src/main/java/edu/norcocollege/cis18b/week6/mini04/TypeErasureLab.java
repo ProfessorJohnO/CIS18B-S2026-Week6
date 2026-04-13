@@ -16,4 +16,6 @@ public class TypeErasureLab {
         System.out.println("List is instance of java.util.List: " + listInstanceCheck);
         System.out.println("Course token simple name: " + TypeTokenPrinter.simpleNameOf(String.class));
     }
+    // Type erasure influences API logging and diagnostics by ensuring no new classes are created
+    // for parameterized types so logging and diagnosis can be properly done.
 }
