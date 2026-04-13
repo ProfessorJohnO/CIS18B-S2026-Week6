@@ -18,7 +18,7 @@ public class WildcardsPecsClinic {
         List<Integer> copySource = List.of(70, 75, 80);
         List<Number> copiedValues = new ArrayList<>();
         WildcardUtils.copyAll(copySource, copiedValues);
-        // changes
+        // Creates new list of Strings then is copied
         List<String> copyString = List.of("Clara", "Henry", "Bill");
         List<String> copiedNames = new ArrayList<>();
         WildcardUtils.copyAll(copyString, copiedNames);
