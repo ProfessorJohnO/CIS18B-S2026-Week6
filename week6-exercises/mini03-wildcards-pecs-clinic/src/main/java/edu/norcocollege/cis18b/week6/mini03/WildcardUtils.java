@@ -6,7 +6,7 @@ public final class WildcardUtils {
 
     private WildcardUtils() {
     }
-
+      // producer method: reads values from the list, so we utilize ? extends Number (PECS: Producer Extends)
     public static double sumAll(List<? extends Number> values) {
         double total = 0.0;
         for (Number value : values) {
@@ -21,8 +21,9 @@ public final class WildcardUtils {
         values.add(75);
         values.add(80);
     }
-
+      // this is the implementation of the extension challenge
     public static <T> void copyAll(List<? extends T> source, List<? super T> target) {
         target.addAll(source);
     }
 }
+
