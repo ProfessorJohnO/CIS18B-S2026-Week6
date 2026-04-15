@@ -5,8 +5,9 @@ import java.util.List;
 public final class WildcardUtils {
 
     private WildcardUtils() {
+        // Private constructor to prevent instantiation
     }
-
+   
     public static double sumAll(List<? extends Number> values) {
         double total = 0.0;
         for (Number value : values) {
@@ -14,14 +15,13 @@ public final class WildcardUtils {
         }
         return total;
     }
-
-    // PECS: consumer takes values, so use ? super Integer.
+  
     public static void addPracticeScores(List<? super Integer> values) {
         values.add(70);
         values.add(75);
         values.add(80);
     }
-
+    
     public static <T> void copyAll(List<? extends T> source, List<? super T> target) {
         target.addAll(source);
     }
