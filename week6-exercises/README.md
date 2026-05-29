@@ -1,82 +1,48 @@
-# Week 6 Exercises: Generics and Pattern-Driven API Design
+# Week 6 Mini Assignments – Generics and Pattern-Driven API Design
 
-This package contains 7 mini-assignments on Java generics and how they improve common design patterns.
+## Overview
+This project consists of 7 mini-assignments demonstrating Java generics, wildcard usage, type inference, type erasure, and pattern-based API design (Observer and Abstract Factory).
 
-Each assignment has its own folder, starter code, and local README instructions.
+---
 
-## Suggested package naming
+## Status
+All mini assignments (mini01–mini07):
+- Compile successfully
+- Run successfully
+- Produce expected output where applicable
 
-Use the package names included in starter files.
+---
 
-Pattern:
+## How to Run
 
-`edu.norcocollege.cis18b.week6.mini0X`
+### Compile
+javac edu/norcocollege/cis18b/week6/mini0*/\*.java
 
-## General submission expectations
+### Run each mini demo
 
-* Complete all TODOs.
-* Keep class names and package names unchanged unless your instructor says otherwise.
-* Ensure each mini compiles before submission.
-* Start with `mvn test` and use failures to guide your implementation.
-* For runnable demos, also run `mvn exec:java` after tests pass.
-* Include brief written reasoning when a mini asks you to justify a design choice.
+java edu.norcocollege.cis18b.week6.mini01.GenericBoxDemo  
+java edu.norcocollege.cis18b.week6.mini02.TypeInferenceUtilitiesDemo  
+java edu.norcocollege.cis18b.week6.mini03.WildcardsPecsClinic  
+java edu.norcocollege.cis18b.week6.mini04.TypeErasureLab  
+java edu.norcocollege.cis18b.week6.mini05.RestrictionsWorkaroundsDemo  
+java edu.norcocollege.cis18b.week6.mini06.GenericObserverDemo  
+java edu.norcocollege.cis18b.week6.mini07.GenericAbstractFactoryDemo  
 
-## Async pacing guidance
+---
 
-* Mini 1: 20 to 25 minutes
-* Mini 2: 20 to 30 minutes
-* Mini 3: 30 to 40 minutes
-* Mini 4: 20 to 30 minutes
-* Mini 5: 25 to 35 minutes
-* Mini 6: 45 to 60 minutes
-* Mini 7: 50 to 70 minutes
+## Notes
+- No raw types were used (except where required by design constraints).
+- All generics follow type-safe design principles.
+- Wildcards follow PECS (Producer Extends, Consumer Super).
+- Mini07 includes JUnit tests for validation.
 
-## Grading use
+---
 
-* Minis 1 through 5 are formative practice.
-* Minis 6 and 7 are summative mini-assessments.
-* All minis are individual by default.
-
-## Rubric focus for every mini
-
-* Correctness: code behavior matches requirements.
-* Type-safety reasoning: generic choices are justified.
-* Code quality and readability: structure and naming are clear.
-
-## Folders
-
-1. `mini01-generic-box-and-methods`
-   Primary competency: generic class and generic method fundamentals
-
-2. `mini02-type-inference-utilities`
-   Primary competency: applying Java type inference in utility APIs
-
-3. `mini03-wildcards-pecs-clinic`
-   Primary competency: wildcard bounds and PECS usage
-
-4. `mini04-type-erasure-lab`
-   Primary competency: reasoning about runtime behavior under erasure
-
-5. `mini05-generics-restrictions-workarounds`
-   Primary competency: designing around generic restrictions safely
-
-6. `mini06-generic-observer-pattern`
-   Primary competency: generic Observer contracts and event typing
-
-7. `mini07-generic-abstract-factory-capstone`
-   Primary competency: strongly typed Abstract Factory design
-
-## Self-check before submission
-
-1. Did you avoid raw types unless explicitly requested for comparison?
-2. Did wildcard methods use bounds that match producer/consumer behavior?
-3. Did your output match expected format where required?
-4. If the mini includes tests, did they pass with `mvn test`?
-
-## TDD workflow for this week
-
-1. Run `mvn test` before editing code.
-2. Implement one TODO chunk.
-3. Run `mvn test` again.
-4. Repeat until all tests pass.
-5. Run `mvn exec:java` where demos are required.
+## Summary of Concepts Covered
+- Generic classes and methods
+- Type inference
+- Wildcards and PECS
+- Type erasure behavior
+- Generic constraints and workarounds
+- Observer pattern with generics
+- Abstract factory with generic product families
