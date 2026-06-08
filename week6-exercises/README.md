@@ -80,3 +80,16 @@ Pattern:
 3. Run `mvn test` again.
 4. Repeat until all tests pass.
 5. Run `mvn exec:java` where demos are required.
+## Week 6 Reflection
+
+What I learned:
+- Generic classes and methods
+- Type inference
+- Wildcards and PECS
+- Type erasure
+
+Most challenging topic:
+- Understanding when to use ? extends versus ? super
+
+Favorite pattern:
+- Generic Observer Pattern
