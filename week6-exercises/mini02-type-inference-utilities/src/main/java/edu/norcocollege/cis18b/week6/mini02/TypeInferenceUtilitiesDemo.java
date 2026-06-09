@@ -10,13 +10,22 @@ public class TypeInferenceUtilitiesDemo {
         return second;
     }
 
+    public static <T> T chooseNonNull(T first, T second)
+    {
+        return first != null ? first:second;
+    }
+
+
     public static void main(String[] args) {
         Pair<String, Integer> studentScore = pair("Ada", 98);
         String secondName = chooseSecond("Ada", "Grace");
         String explicitValue = TypeInferenceUtilitiesDemo.<String>chooseSecond(null, "fallback");
 
+        String nonNullValue = chooseNonNull(null, "Extension Fallback");
+
         System.out.println("Pair: " + studentScore);
         System.out.println("Second name: " + secondName);
         System.out.println("Explicit value: " + explicitValue);
+        System.out.println("Non-null Choice: "+ nonNullValue);
     }
 }

@@ -6,7 +6,9 @@ public final class WildcardUtils {
 
     private WildcardUtils() {
     }
-
+    //PECS Explanatation:
+    // "Producer Extends: Produces Numbers for us to read
+    // Consumer Super: consumes Integers that we add
     public static double sumAll(List<? extends Number> values) {
         double total = 0.0;
         for (Number value : values) {
@@ -23,6 +25,9 @@ public final class WildcardUtils {
     }
 
     public static <T> void copyAll(List<? extends T> source, List<? super T> target) {
-        target.addAll(source);
+        for(T element: source)
+        {
+            target.add(element);
+        }
     }
 }

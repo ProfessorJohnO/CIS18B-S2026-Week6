@@ -15,5 +15,9 @@ public class TypeErasureLab {
         System.out.println("Same runtime class: " + sameRuntimeClass);
         System.out.println("List is instance of java.util.List: " + listInstanceCheck);
         System.out.println("Course token simple name: " + TypeTokenPrinter.simpleNameOf(String.class));
+
+        System.out.println("Erasure removes all  generic type arguments during complication");
+        System.out.println("At runtime both collections revert to their raw type makng their classes identical");
+        System.out.println("Because type parameters do not exsist at runtime, you cannot use instanceOf");
     }
 }
