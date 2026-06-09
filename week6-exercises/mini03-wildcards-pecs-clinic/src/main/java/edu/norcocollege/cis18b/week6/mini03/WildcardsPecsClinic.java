@@ -22,3 +22,8 @@ public class WildcardsPecsClinic {
         System.out.println("Copied values: " + copiedValues);
     }
 }
+
+/*
+Even though integer is a subclass of number, List<Integer> is NOT a subclass of List<Number>.
+List<Number> baseline = new ArrayList<Integer>(); will cause compile-time error
+ */

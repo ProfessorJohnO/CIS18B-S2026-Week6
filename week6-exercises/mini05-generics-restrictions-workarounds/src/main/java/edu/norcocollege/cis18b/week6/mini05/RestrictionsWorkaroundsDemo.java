@@ -12,5 +12,7 @@ public class RestrictionsWorkaroundsDemo {
         System.out.println("Default retries: " + registry.get("retries", Integer.class));
         System.out.println("Default status: " + registry.get("status", String.class));
         System.out.println("Created message: " + messageFactory.create());
+
+        System.out.println("Generics compile down to Object references. Primitive types do not extend Object, so they are autoboxed into Object-ready wrappers");
     }
 }
